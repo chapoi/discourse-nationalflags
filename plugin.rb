@@ -35,7 +35,7 @@ after_initialize do
   register_editable_user_custom_field :nationalflag_iso
     
 
-  add_to_serializer(:post, :user_signature) {
+  add_to_serializer(:post, :user_national_flag) {
     object.user.custom_fields['nationalflag_iso']
   }
 
